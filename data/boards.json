@@ -1,0 +1,42 @@
+{
+  "course": "star-7",
+  "owner": "ridge",
+  "label": "夜空课",
+  "requests": [
+    {
+      "id": "edit-8",
+      "engagement": "e58",
+      "actions": [
+        "summary",
+        "credit"
+      ]
+    },
+    {
+      "id": "edit-9",
+      "engagement": "e58",
+      "actions": [
+        "delegate"
+      ]
+    },
+    {
+      "id": "edit-10",
+      "engagement": "e59",
+      "actions": [
+        "summary",
+        "credit",
+        "delegate"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "time": 14,
+      "label": "冬季观星"
+    },
+    {
+      "time": 18,
+      "owner": "brook",
+      "engagement": "e59"
+    }
+  ]
+}

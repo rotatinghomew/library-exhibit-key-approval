@@ -1,0 +1,31 @@
+{
+  "relying_party": "exhibit.invalid",
+  "origin": "https://exhibit.invalid",
+  "admins": [
+    {
+      "person": "ning",
+      "institution": "ridge",
+      "credential_id": "webauthn-ning",
+      "scope": [
+        "summary",
+        "credit",
+        "delegate"
+      ],
+      "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEuCuAtwavkYbjqqlROW2F+1aUczqx\nGUM7HBbKQnbvHHXmUTk45favaDpu4MusWRQhUh9hAn3jhwTqbEI/UCTD8w==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "engagements": [
+    {
+      "id": "e58",
+      "instructor": "lei",
+      "institution": "ridge",
+      "period": "winter"
+    },
+    {
+      "id": "e59",
+      "instructor": "lei",
+      "institution": "brook",
+      "period": "spring"
+    }
+  ]
+}

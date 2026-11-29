@@ -1,0 +1,7 @@
+{
+  "id": "webauthn-ning",
+  "type": "public-key",
+  "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWkdWemExOWphR0ZzYkdWdVoyVXRaV1JwZEMwNCIsIm9yaWdpbiI6Imh0dHBzOi8vZXhoaWJpdC5pbnZhbGlkIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+  "authenticatorData": "7i4-JdoNnXQwitnUrD0hRJxUCdregg86WNkFPzPmBWgFAAAAAQ",
+  "signature": "MEQCIEdhm4ymUL7DrLOVrPOVNkkoWLlLpTBwbZiCBfTxe79oAiAruhNWhAKCbjA3bh89HWWgISsEeicqIp1kXKptCz3N_w"
+}
